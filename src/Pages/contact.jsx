@@ -1,50 +1,89 @@
+
 import React from "react";
 
 function Contact() {
+  function handleSubmit(e) {
+    e.preventDefault();
+    alert("Thank you! Your enquiry has been received.");
+    e.target.reset();
+  }
+
   return (
-    <div className="contact">
+    <div>
+      <section className="page-banner">
+        <h1>CONTACT US</h1>
+        <p>We are ready to take care of your car.</p>
+      </section>
 
-      <h1>Contact Us</h1>
+      <section className="contact section">
 
-      <p>Get in touch with us for car services.</p>
+        <div className="contact-info">
+          <p className="small-heading">GET IN TOUCH</p>
+          <h2>LET'S TALK ABOUT YOUR CAR</h2>
 
-      <form>
+          <p>
+            Contact us today to book your car service
+            or ask about our ceramic coating packages.
+          </p>
 
-        <input
-          type="text"
-          placeholder="Enter Your Name"
-          required
-        />
+          <div className="info-box">
+            <h3>📞 Phone</h3>
+            <p>+91 98765 43210</p>
+          </div>
 
-        <input
-          type="email"
-          placeholder="Enter Your Email"
-          required
-        />
+          <div className="info-box">
+            <h3>✉ Email</h3>
+            <p>carcare@example.com</p>
+          </div>
 
-        <input
-          type="tel"
-          placeholder="Enter Your Phone Number"
-          required
-        />
+          <div className="info-box">
+            <h3>📍 Location</h3>
+            <p>Your City, India</p>
+          </div>
+        </div>
 
-        <select required defaultValue="">
-          <option value="" disabled>Select Service</option>
-          <option>Car Washing</option>
-          <option>Ceramic Coating</option>
-          <option>Car Polishing</option>
-          <option>Interior Cleaning</option>
-        </select>
+        <form className="contact-form" onSubmit={handleSubmit}>
+          <h2>BOOK YOUR SERVICE</h2>
 
-        <textarea
-          placeholder="Enter Your Message"
-          rows="5"
-        ></textarea>
+          <input
+            type="text"
+            placeholder="Your Name"
+            required
+          />
 
-        <button type="submit">Submit</button>
+          <input
+            type="email"
+            placeholder="Your Email"
+            required
+          />
 
-      </form>
+          <input
+            type="tel"
+            placeholder="Your Phone Number"
+            required
+          />
 
+          <select required defaultValue="">
+            <option value="" disabled>Select Your Service</option>
+            <option>Car Washing</option>
+            <option>Ceramic Coating</option>
+            <option>Car Detailing</option>
+            <option>Paint Protection</option>
+            <option>Interior Cleaning</option>
+            <option>Car Polishing</option>
+          </select>
+
+          <textarea
+            rows="5"
+            placeholder="Your Message"
+          />
+
+          <button type="submit" className="main-btn">
+            Submit Enquiry ↗
+          </button>
+        </form>
+
+      </section>
     </div>
   );
 }

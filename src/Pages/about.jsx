@@ -1,32 +1,50 @@
+
 import React from "react";
 
 function About() {
   return (
-    <div className="about">
+    <div>
+      <section className="page-banner">
+        <h1>ABOUT CARCARE</h1>
+        <p>Your car deserves the best care.</p>
+      </section>
 
-      <h1>About Us</h1>
+      <section className="about section">
+        <div className="about-image">
+          <img
+            src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=900&q=80"
+            alt="Professional car detailing"
+          />
+        </div>
 
-      <p>
-        Welcome to CarCare. We provide professional
-        car washing, car polishing, ceramic coating
-        and interior cleaning services.
-      </p>
+        <div className="about-content">
+          <p className="small-heading">WHO WE ARE</p>
+          <h2>PASSION FOR PERFECT CAR CARE</h2>
 
-      <p>
-        Our goal is to provide the best car care
-        services and customer satisfaction.
-      </p>
+          <p>
+            Welcome to CarCare, your destination for
+            professional car washing, detailing and
+            ceramic coating services.
+          </p>
 
-      <h2>Why Choose Us?</h2>
+          <p>
+            We believe every car deserves attention,
+            protection and a beautiful finish. We focus
+            on quality products, professional service
+            and customer satisfaction.
+          </p>
 
-      <ul>
-        <li>Professional Car Services</li>
-        <li>Experienced Team</li>
-        <li>Quality Products</li>
-        <li>Affordable Prices</li>
-        <li>Customer Satisfaction</li>
-      </ul>
+          <h3>Why Choose Us?</h3>
 
+          <ul>
+            <li>Professional car care services</li>
+            <li>Quality products and equipment</li>
+            <li>Affordable service packages</li>
+            <li>Attention to every detail</li>
+            <li>Customer satisfaction</li>
+          </ul>
+        </div>
+      </section>
     </div>
   );
 }

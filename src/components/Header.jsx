@@ -1,17 +1,24 @@
+
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 
 function Header() {
   return (
-    <nav className="navbar">
-      <h2>CarCare</h2>
+    <header className="navbar">
+      <Link to="/" className="logo">
+        CAR<span>CARE</span>
+      </Link>
 
-      <div className="nav-links">
-        <Link to="/">Home</Link>
-        <Link to="/about">About</Link>
-        <Link to="/contact">Contact</Link>
-      </div>
-    </nav>
+      <nav className="nav-links">
+        <NavLink to="/" end>Home</NavLink>
+        <NavLink to="/about">About</NavLink>
+        <NavLink to="/contact">Contact</NavLink>
+      </nav>
+
+      <Link to="/contact" className="nav-button">
+        Book Service ↗
+      </Link>
+    </header>
   );
 }
 
