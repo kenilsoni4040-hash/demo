@@ -15,7 +15,7 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Rudrax Patil
+          nirmal shah
         </a>
       </header>
     </div>
