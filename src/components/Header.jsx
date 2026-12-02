@@ -6,17 +6,20 @@ function Header() {
   return (
     <header className="navbar">
       <Link to="/" className="logo">
-        CAR<span>CARE</span>
+        <span className="logo-icon">C</span>
+        <span>CAR<span className="gold">CARE</span>
+          <small>THE ART OF AUTOMOTIVE CARE</small>
+        </span>
       </Link>
 
       <nav className="nav-links">
         <NavLink to="/" end>Home</NavLink>
-        <NavLink to="/about">About</NavLink>
+        <NavLink to="/about">About Us</NavLink>
         <NavLink to="/contact">Contact</NavLink>
       </nav>
 
       <Link to="/contact" className="nav-button">
-        Book Service ↗
+        BOOK AN APPOINTMENT ↗
       </Link>
     </header>
   );
